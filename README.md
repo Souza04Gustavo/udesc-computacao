@@ -20,13 +20,18 @@ Abaixo está uma lista das matérias, organizadas por suas respectivas pastas ne
 | `LFA`        | Linguagens Formais e Autômatos       | `RICARDO FERREIRA MARTINS`             | `2024/2`      |
 | `LPG`        | Linguagem de Programação             | `RICARDO FERREIRA MARTINS`             | `2023/2`      |
 | `MFO`        | Métodos Formais                      | `CRISTIANO DAMIANI VASCONCELLOS`       | `2026/1`      |
+| `ODAW`       | Desenvolvimento de Alicações na Web  | `DEBORA CABRAL NAZARIO`                | `2026/2`      |
+| `OEAD`       | Educação a Distância                 | `AVANILDE KEMCZINSKI`                  | `2026/2`      |
 | `OGMR`       | Gerência e Mobilidade em Redes       | `ADRIANO FIORESE`                      | `2026/1`      |
+| `OTES06`     | Programação para Dispositivos Móveis | `ALLAN RODRIGO LEITE`                  | `2026/2`      |
+| `PAA`        | Projeto e Análise de Algoritmos      | `YURI KASZUBOWSKI LOPES`               | `2026/2`      |
 | `PES`        | Pesquisa Operacional                 | `CARLOS NORBERTO VETORAZZI JUNIOR`     | `2025/2`      |
 | `PIM`        | Processamento de Imagens             | `GILMARIO BARBOSA DOS SANTOS`          | `2025/2`      |
 | `SDI`        | Sistemas Distríbuidos                | `GUILHERME PIEGAS KOSLOVSKI`           | `2026/1`      |
 | `SID`        | Sistemas Digitais                    | `LEANDRO ISRAEL PINTO`                 | `2024/1`      |
 | `SOFT`       | Engenharia de Software               | `REBECA SCHROEDER FREITAS`             | `2025/1`      |
 | `SOP`        | Sistemas Operacionais                | `RAFAEL RODRIGUES OBELHEIRO`           | `2025/1`      |
+| `TCC01`      | Trabalho de Conclusão de Curso I     | `YURI KASZUBOWSKI LOPES`               | `2026/2`      |
 | `TEC`        | Teoria da Computação                 | `KARINA GIRARDI ROGGIA`                | `2025/2`      |
 | `TEG`        | Teoria dos Grafos                    | `GILMARIO BARBOSA DOS SANTOS`          | `2024/2`      |
 
